@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imágenes Apiladas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="logo"><img src="capi.png" alt="Logo" style="width: 150px; height: 150px;"></div>
+    <div class="container">
+        <div class="images">
+            <img src="manzana.png" alt="Manzana" data-name="Manzana">
+            <img src="banana.jpg" alt="Banana" data-name="Banana">
+            <img src="naranja.png" alt="Naranja" data-name="Naranja">
+            <img src="uva.jpg" alt="Uva" data-name="Uva">
+        </div>
+        <div class="selected-list">
+            <h3>Seleccionados:</h3>
+            <ul id="selected-items"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
